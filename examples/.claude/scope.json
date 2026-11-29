@@ -1,0 +1,4 @@
+{
+  "allow": ["src/*", "tests/*", "kernels/*"],
+  "pin": ["eval/*", "data/val/*", "configs/hparams.yaml"]
+}
