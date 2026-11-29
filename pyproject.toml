@@ -1,0 +1,28 @@
+[project]
+name = "scope-guard"
+version = "0.1.0"
+description = "Claude Code hook that blocks out-of-scope edits, pins eval files by checksum, and adds a second-model diff review"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+review = ["anthropic>=0.40"]
+
+[project.scripts]
+scope-guard = "scope_guard.cli:main"
+demo = "scope_guard.demo:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
